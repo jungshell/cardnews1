@@ -1235,6 +1235,12 @@
       "keyword": "일일 자동 크롤링",
       "article_count": 3,
       "timestamp": "2026-11-29T11:46:44+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "keyword": "일일 자동 크롤링",
+      "article_count": 11,
+      "timestamp": "2026-11-30T12:06:24+09:00"
     }
   ],
   "deployments": []
