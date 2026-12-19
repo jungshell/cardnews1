@@ -1,20 +1,29 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-19",
   "articles": [
     {
-      "title": "&quot;AI 어렵지 않아요&quot;…커피 한잔하며 배우는 인공지능",
-      "originallink": "https://www.tjb.co.kr/news05/bodo/view/id/107207",
-      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107207",
-      "description": "&quot; 이곳은 <b>충남콘텐츠진흥원</b>이 과기정통부의 지원을 받아 설립한 '모두의 AI 라운지'입니다. 가벼운 마음으로 AI 기술을 체험하고, 자연스럽게 수준에 맞는 AI 교육으로 이어지도록 만든 공간인데, 전국 5곳에 문을 열었고... ",
-      "pubDate": "Sun, 13 Dec 2026 20:42:00 +0900",
-      "relevance_score": 2.270995058734568,
-      "full_title": "\"AI 어렵지 않아요\"…커피 한잔하며 배우는 인공지능"
+      "title": "지역은 어떻게 미래 성장의 주체가 될 것인가…문화·기술·산업에서 해...",
+      "originallink": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88862",
+      "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88862",
+      "description": "한국여교수총연합회(회장 <b>김곡미</b>)가 12월 17일 지역의 미래 가치와 지속가능한 발전 방향을 모색하기 위한 2026... <b>김곡미</b> 한국여교수총연합회 회장은 환영사를 통해 &quot;지역은 더는 중앙의 지원을 기다리는 공간이 아니라... ",
+      "pubDate": "Fri, 18 Dec 2026 16:50:00 +0900",
+      "relevance_score": 1.2461869522376543,
+      "full_title": "지역은 어떻게 미래 성장의 주체가 될 것인가…문화·기술·산업에서 해법을 찾다"
+    },
+    {
+      "title": "한국여교수총연합회, 2026 동계학술대회 '로컬의 미래를 디자인하다Ⅱ'...",
+      "originallink": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075631",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075631",
+      "description": "한국여교수총연합회(회장 <b>김곡미</b>)가 지역의 미래 가치와 지속가능한 발전 방향을 모색하기 위한 2026... <b>김곡미</b> 한국여교수총연합회 회장은 환영사를 통해 &quot;지역은 더 이상 중앙의 지원을 기다리는 공간이 아니라 고유한... ",
+      "pubDate": "Fri, 18 Dec 2026 16:38:00 +0900",
+      "relevance_score": 1.235075840787037,
+      "full_title": "한국여교수총연합회, 2026 동계학술대회 ‘로컬의 미래를 디자인하다Ⅱ’ 성료"
     }
   ],
   "meta": {
     "collected_count": 1600,
-    "unique_count": 1075,
-    "recent_count": 13,
-    "saved_count": 1
+    "unique_count": 1070,
+    "recent_count": 19,
+    "saved_count": 2
   }
 }
